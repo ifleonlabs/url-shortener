@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>url-shortener</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>🔗 shortlink</h1>
+      <p class="subtitle">Shorten a URL and track its clicks</p>
+    </header>
+
+    <form id="shorten-form" class="card shorten">
+      <input type="url" id="url" placeholder="https://example.com/very/long/link" required autocomplete="off" />
+      <input type="text" id="alias" placeholder="custom alias (optional)" autocomplete="off" />
+      <button type="submit">Shorten</button>
+    </form>
+
+    <p id="status" class="status" hidden></p>
+
+    <section id="links" class="links"></section>
+    <p id="empty" class="empty" hidden>No links yet — shorten one above.</p>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
